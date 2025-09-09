@@ -1,0 +1,91 @@
+/* styles.css */
+
+/* Fonte limpa e moderna */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+  color: #3e3e3e;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Título */
+h1 {
+  margin-top: 40px;
+  color: #4b3621; /* marrom escuro elegante */
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+/* Formulário */
+form {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 450px;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #5a4633; /* marrom suave */
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #fafafa;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Foco nos inputs */
+input:focus {
+  outline: none;
+  border-color: #8b5e3c; /* marrom médio */
+  box-shadow: 0 0 5px rgba(139, 94, 60, 0.3);
+}
+
+/* Botão */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #8b5e3c; /* marrom médio */
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Efeito hover no botão */
+button:hover {
+  background-color: #6f4b2d; /* marrom mais escuro */
+  transform: scale(1.02);
+}
+
+/* Responsividade */
+@media (max-width: 500px) {
+  form {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
